@@ -1,6 +1,7 @@
 # 🍬 Candy Crush – C++ Programming Fundamentals Project
 
-## About the Project
+## 📖 About the Project
+
 Candy Crush is a match-3 puzzle game developed in C++ using the SFML multimedia library. The game features a graphical interface, a 9×9 candy grid, interactive gameplay, scoring, and game management systems.
 
 This project is developed as a Programming Fundamentals Mini Term Project for BS Data Science at FAST-NUCES Lahore. It uses procedural programming concepts and fundamental C++ techniques without Object-Oriented Programming (OOP).
@@ -47,26 +48,24 @@ This project demonstrates:
 
 ## 👥 Team Members
 
-| Name | Role |
-|---|---|---|
-| Arham | Grid Logic & Matching |
-| M. Abdullah | Game Systems & File Handling |
-| Ali Azhar | GUI & User Interaction |
+- **Arham** — Grid Logic & Matching
+- **M. Abdullah** — Game Systems & File Handling
+- **Ali Azhar** — GUI & User Interaction
 
 ## ⚙️ Requirements
 
 - Windows operating system
-- Visual Studio with C++ Desktop Development
+- Visual Studio with Desktop Development using C++
 - SFML library
 - C++ compiler
 
 ## 🚀 How to Run
 
-1. Download or clone this repository.
+1. Clone or download this repository.
 2. Install Visual Studio with Desktop Development using C++.
 3. Install and configure the SFML library.
 4. Open the project in Visual Studio.
-5. Configure the SFML include directories and libraries if required.
+5. Configure SFML include directories and libraries if required.
 6. Build and run the project.
 
 ## 📁 Project Structure
@@ -74,22 +73,22 @@ This project demonstrates:
 ```text
 Candy-Crush-project/
 │
-├── images/          # Candy images and game assets
-├── main.cpp         # Main game source code
-├── leaderboard.txt  # Leaderboard data
-├── savegame.txt    # Saved game data
-├── README.md        # Project documentation
-└── .gitignore       # Ignored files
+├── images/             # Candy images and game assets
+├── main.cpp            # Main game source code
+├── leaderboard.txt     # Leaderboard data
+├── savegame.txt        # Saved game data
+├── README.md           # Project documentation
+└── .gitignore          # Ignored files
 ```
 
 ## 🎓 Course Information
 
-**Course:** CS1002 – Programming Fundamentals  
-**Program:** BS Data Science  
-**Section:** 1B  
-**Semester:** Fall 2026  
-**Instructor:** Miss Anosha Khan  
-**Teaching Assistant:** Muhammad Hussain  
+- **Course:** CS1002 – Programming Fundamentals
+- **Program:** BS Data Science
+- **Section:** 1B
+- **Semester:** Fall 2026
+- **Instructor:** Miss Anosha Khan
+- **Teaching Assistant:** Muhammad Hussain
 
 ---
 
