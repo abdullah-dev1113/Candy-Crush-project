@@ -47,11 +47,11 @@ This project demonstrates:
 
 ## 👥 Team Members
 
-| Name | Roll Number | Role |
+| Name | Role |
 |---|---|---|
-| Arham | 26L-2552 | Grid Logic & Matching |
-| M. Abdullah | 26L-2571 | Game Systems & File Handling |
-| Ali Azhar | 26L-2579 | GUI & User Interaction |
+| Arham | Grid Logic & Matching |
+| M. Abdullah | Game Systems & File Handling |
+| Ali Azhar | GUI & User Interaction |
 
 ## ⚙️ Requirements
 
